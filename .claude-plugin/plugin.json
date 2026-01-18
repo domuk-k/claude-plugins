@@ -1,0 +1,9 @@
+{
+  "name": "dwkim-plugins",
+  "version": "1.0.0",
+  "description": "Personal Claude Code plugin marketplace for AI-native development workflows",
+  "author": "Dongwook Kim <dannyworks102@gmail.com>",
+  "repository": "https://github.com/domuk-k/claude-plugins",
+  "license": "MIT",
+  "keywords": ["claude-code", "plugins", "ai-native", "pkm", "productivity"]
+}
